@@ -7,7 +7,7 @@
 Claude Code'a şunu yaz:
 
 ```text
-Bu skill'i kur: https://github.com/RobotBey/preflight
+Bu skill'i kur: https://github.com/RobotBey/PreFlight-
 ```
 
 Sonra yeni bir oturumda: `Projemi yayınlamadan önce PreFlight ile kontrol et.`
