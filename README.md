@@ -43,4 +43,4 @@ python skills/preflight/scripts/preflight.py demo-proje --html rapor.html
 Kalıplara bakar; her açığı bulamaz ve yanlış alarm verebilir. Yalnızca kendi projelerinde kullan.
 
 ## English
-A Claude skill that scans a folder or zip for exposed secrets, sensitive files and common weak spots, scans git history, writes a graded HTML report and builds a clean zip. Python standard library only, offline. Messages are in Turkish. Install: tell Claude Code `Install this skill: https://github.com/RobotBey/preflight`.
+A Claude skill that scans a folder or zip for exposed secrets, sensitive files and common weak spots, scans git history, writes a graded HTML report and builds a clean zip. Python standard library only, offline. Messages are in Turkish. Install: tell Claude Code `Install this skill: https://github.com/RobotBey/PreFlight-`.
